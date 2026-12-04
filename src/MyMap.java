@@ -1,18 +1,24 @@
-/*     TODO
-Name:
-Design Recipe of interface
+// Name: Arina Vetrova
 
-*/
+/*
+ * Design Recipe:
+ * Purpose:
+ * Defines the methods required for a HashMap.
+ *
+ * Examples:
+ * getItem(1) returns the value associated with key 1.
+ * contains(1) returns true if key 1 exists.
+ */
 public interface MyMap<K, V> {
-  public V getItem(K key);
+  V getItem(K key);
 
-  public void setItem(K key, V value);
+  void setItem(K key, V value);
 
-  public V removeItem(K key);
+  V removeItem(K key);
 
-  public boolean contains(K key);
+  boolean contains(K key);
 
-  public int size();
+  int size();
 
-  public HashNode<K, V> entries();
+  HashNode<K, V> entries();
 }
